@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VoiceChanger" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#1F3D3A</item>
+        <item name="colorOnPrimary">#FAF6EF</item>
+        <item name="android:windowBackground">#FAF6EF</item>
+    </style>
+</resources>
